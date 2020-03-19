@@ -2,4 +2,4 @@
 
 ### VER PÁGINA DE INSTALACIÓN
 
-ENLACE: [instalacion](Instalación)
+ENLACE: [instalacion](Instalacion)
