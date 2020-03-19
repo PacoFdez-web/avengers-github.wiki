@@ -3,4 +3,4 @@
 1 - XXXX
 2 - XXXX
 
-Finalmente, `**npm install**`
+Finalmente, `npm install`
